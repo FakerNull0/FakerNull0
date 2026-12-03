@@ -7,6 +7,9 @@ Something..?
 
 💻 Linux and Windows user
 
+---
+@FakerLinux
+
 <p align="center"> 
   <img src="https://raw.githubusercontent.com/FakerNull0/FakerNull0/output/github-snake-dark.svg" alt="Snake" />
 </p>
